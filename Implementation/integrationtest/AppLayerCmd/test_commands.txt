@@ -1,0 +1,3 @@
+apply sharpen
+set zoom factor 2
+apply zoom

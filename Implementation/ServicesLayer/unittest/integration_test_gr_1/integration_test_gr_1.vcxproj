@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>16.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{2015e81a-712a-48be-8a2e-7d6fa4331c40}</ProjectGuid>
+    <RootNamespace>integrationtestgr1</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>false</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>false</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="integration_test_gr_1.cpp" />
+    <ClCompile Include="IOFactory.cpp" />
+    <ClCompile Include="JPEG_IO_Proxy.cpp" />
+    <ClCompile Include="JPEG_READER.cpp" />
+    <ClCompile Include="jpeg_util_src\jcapimin.c" />
+    <ClCompile Include="jpeg_util_src\jcapistd.c" />
+    <ClCompile Include="jpeg_util_src\jccoefct.c" />
+    <ClCompile Include="jpeg_util_src\jccolor.c" />
+    <ClCompile Include="jpeg_util_src\jcdctmgr.c" />
+    <ClCompile Include="jpeg_util_src\jchuff.c" />
+    <ClCompile Include="jpeg_util_src\jcinit.c" />
+    <ClCompile Include="jpeg_util_src\jcmainct.c" />
+    <ClCompile Include="jpeg_util_src\jcmarker.c" />
+    <ClCompile Include="jpeg_util_src\jcmaster.c" />
+    <ClCompile Include="jpeg_util_src\jcomapi.c" />
+    <ClCompile Include="jpeg_util_src\jcparam.c" />
+    <ClCompile Include="jpeg_util_src\jcphuff.c" />
+    <ClCompile Include="jpeg_util_src\jcprepct.c" />
+    <ClCompile Include="jpeg_util_src\jcsample.c" />
+    <ClCompile Include="jpeg_util_src\jctrans.c" />
+    <ClCompile Include="jpeg_util_src\jdapimin.c" />
+    <ClCompile Include="jpeg_util_src\jdapistd.c" />
+    <ClCompile Include="jpeg_util_src\jdatadst.c" />
+    <ClCompile Include="jpeg_util_src\jdatasrc.c" />
+    <ClCompile Include="jpeg_util_src\jdcoefct.c" />
+    <ClCompile Include="jpeg_util_src\jdcolor.c" />
+    <ClCompile Include="jpeg_util_src\jddctmgr.c" />
+    <ClCompile Include="jpeg_util_src\jdhuff.c" />
+    <ClCompile Include="jpeg_util_src\jdinput.c" />
+    <ClCompile Include="jpeg_util_src\jdmainct.c" />
+    <ClCompile Include="jpeg_util_src\jdmarker.c" />
+    <ClCompile Include="jpeg_util_src\jdmaster.c" />
+    <ClCompile Include="jpeg_util_src\jdmerge.c" />
+    <ClCompile Include="jpeg_util_src\jdphuff.c" />
+    <ClCompile Include="jpeg_util_src\jdpostct.c" />
+    <ClCompile Include="jpeg_util_src\jdsample.c" />
+    <ClCompile Include="jpeg_util_src\jdtrans.c" />
+    <ClCompile Include="jpeg_util_src\jerror.c" />
+    <ClCompile Include="jpeg_util_src\jfdctflt.c" />
+    <ClCompile Include="jpeg_util_src\jfdctfst.c" />
+    <ClCompile Include="jpeg_util_src\jfdctint.c" />
+    <ClCompile Include="jpeg_util_src\jidctflt.c" />
+    <ClCompile Include="jpeg_util_src\jidctfst.c" />
+    <ClCompile Include="jpeg_util_src\jidctint.c" />
+    <ClCompile Include="jpeg_util_src\jidctred.c" />
+    <ClCompile Include="jpeg_util_src\jmemmgr.c" />
+    <ClCompile Include="jpeg_util_src\jmemnobs.c" />
+    <ClCompile Include="jpeg_util_src\JPEG_Util.c" />
+    <ClCompile Include="jpeg_util_src\jquant1.c" />
+    <ClCompile Include="jpeg_util_src\jquant2.c" />
+    <ClCompile Include="jpeg_util_src\jutils.c" />
+    <ClCompile Include="JPEG_WRITER.CPP" />
+    <ClCompile Include="Message.cpp" />
+    <ClCompile Include="PPM_Image.cpp" />
+    <ClCompile Include="PPM_IO.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="IImageReader.h" />
+    <ClInclude Include="IImageWriter.h" />
+    <ClInclude Include="IIOFactory.h" />
+    <ClInclude Include="IJPEG_Reader.h" />
+    <ClInclude Include="IJPEG_Writer.h" />
+    <ClInclude Include="IOFactory.h" />
+    <ClInclude Include="IPPM_Image.h" />
+    <ClInclude Include="JPEG_IO_Proxy.h" />
+    <ClInclude Include="JPEG_READER.h" />
+    <ClInclude Include="jpeg_util_src\jchuff.h" />
+    <ClInclude Include="jpeg_util_src\jconfig.h" />
+    <ClInclude Include="jpeg_util_src\jdct.h" />
+    <ClInclude Include="jpeg_util_src\jdhuff.h" />
+    <ClInclude Include="jpeg_util_src\jerror.h" />
+    <ClInclude Include="jpeg_util_src\jinclude.h" />
+    <ClInclude Include="jpeg_util_src\jmemsys.h" />
+    <ClInclude Include="jpeg_util_src\jmorecfg.h" />
+    <ClInclude Include="jpeg_util_src\jpegint.h" />
+    <ClInclude Include="jpeg_util_src\jpeglib.h" />
+    <ClInclude Include="jpeg_util_src\JPEG_Util.h" />
+    <ClInclude Include="jpeg_util_src\jversion.h" />
+    <ClInclude Include="JPEG_WRITER.h" />
+    <ClInclude Include="Message.h" />
+    <ClInclude Include="PPM_Image.h" />
+    <ClInclude Include="PPM_IO.h" />
+    <ClInclude Include="ppm_stub.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
